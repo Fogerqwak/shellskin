@@ -1,0 +1,16 @@
+{
+  "name": "shellskin",
+  "version": "0.3.0",
+  "description": "Unofficial skins for the Claude desktop app: five still looks and a pixel crab that acts out what Claude is doing",
+  "license": "MIT",
+  "userConfig": {
+    "crabSize": {
+      "type": "number",
+      "title": "Crab size",
+      "description": "Height of the crab in pixels, 24 to 160",
+      "default": 56,
+      "min": 24,
+      "max": 160
+    }
+  }
+}
